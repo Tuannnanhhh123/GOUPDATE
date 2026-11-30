@@ -83,4 +83,4 @@ const DRIVER_MODELS = {
 };
 // Mô phỏng chuyến xe chạy tự động trên trình duyệt của khách. auto = false nếu muốn admin tự chuyển trạng thái.
 // speedUp: tua nhanh bao nhiêu lần so với thực tế (để buổi demo không phải đợi 20 phút).
-const RIDE_SIM = { auto: true, findSec: 6, assignSec: 4, speedUp: 14 };
+const RIDE_SIM = { auto: false, findSec: 6, assignSec: 4, speedUp: 14 };
